@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: com.notaingreso.Main
+Class-Path: lib/postgresql-42.7.14.jar
+
