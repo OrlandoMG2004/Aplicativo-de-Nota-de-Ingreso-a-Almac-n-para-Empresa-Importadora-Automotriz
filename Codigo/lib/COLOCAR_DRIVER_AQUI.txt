@@ -1,0 +1,4 @@
+Controlador pgJDBC 42.7.14 (PostgreSQL JDBC).
+Ejecuta DESCARGAR_DRIVER_JDBC.bat para descargarlo del sitio oficial.
+No se incluyó el JAR del controlador en el ZIP original.
+https://jdbc.postgresql.org/download/
